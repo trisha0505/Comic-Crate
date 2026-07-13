@@ -1,7 +1,6 @@
 # Comic Crate
 
-A full-stack web application for reading and managing digital comics with premium subscription features.
-
+Comic Crate is a full-stack comic discovery and rating platform that enables users to explore, review, and manage their favorite comics through an interactive and user-friendly web interface.
 ## Features
 
 ### 🎨 Frontend Features
